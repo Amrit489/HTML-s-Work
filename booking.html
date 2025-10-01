@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Booking - Ghumakkad Travel Agency</title>
+    <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+    <header>
+        <h1>Book Your Trip with Ghumakkad</h1>
+    </header>
+
+    <nav>
+        <a target="_blank" href="travelAgency.html">Home</a>
+        <a target="_blank" href="packages.html">Packages</a>
+        <a href="booking.html" class="active">~Book Now~</a>
+        <a target="_blank" href="about.html">About Us & Contacts</a>
+    </nav>
+
+    <section>
+        <h2>Fill Your Booking Details</h2>
+        <form action="#" method="post">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="package">Select Package:</label>
+            <select id="package" name="package" required>
+                <option value="">--Choose a Package--</option>
+                <option value="himalayan">Himalayan Adventure</option>
+                <option value="beach">Beach Bliss</option>
+                <option value="rajasthan">Royal Rajasthan</option>
+                <option value="kerala">Kerala Backwaters</option>
+            </select>
+
+            <label for="date">Travel Date:</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="guests">Number of Guests:</label>
+            <input type="number" id="guests" name="guests" min="1" max="20" required>
+
+            <label for="message">Special Requests:</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+
+            <button type="submit">Submit Booking</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Ghumakkad Travel Agency | All Rights Reserved</p>
+    </footer>
+</body>
+</html>

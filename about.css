@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: bisque;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #ff8c42;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #ff6f00;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover, nav a.active {
+    text-decoration: underline;
+}
+
+.intro {
+    padding: 20px;
+    text-align: center;
+}
+
+.places {
+    padding: 20px;
+}
+
+.place-card {
+    display: flex;
+    align-items: center;
+    background: white;
+    margin: 15px auto;
+    padding: 15px;
+    border-radius: 10px;
+    max-width: 900px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.place-card img {
+    width: 220px;
+    height: 150px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.place-card .desc h3 {
+    margin: 0;
+    color: #ff6f00;
+}
+
+.contact {
+    background: #fff3e0;
+    padding: 20px;
+    text-align: center;
+    border-top: 2px solid #ff8c42;
+}
+
+footer {
+    background-color: #ff8c42;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
